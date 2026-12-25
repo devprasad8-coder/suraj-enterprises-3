@@ -13,8 +13,8 @@ jobs:
       - name: Checkout project
         uses: actions/checkout@v4
 
-      - name: Extract project ZIP
-        run: unzip -o Suraj_Enterprises_Flutter_Starter.zip -d .
+      - name: Extract updated dashboard
+        run: unzip -o Suraj_Enterprises_Admin_Dashboard.zip -d .
 
       - name: Set up Java
         uses: actions/setup-java@v4
@@ -39,5 +39,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Suraj-Enterprises-APK
+          name: Suraj-Enterprises-Updated-APK
           path: build/app/outputs/flutter-apk/app-release.apk
